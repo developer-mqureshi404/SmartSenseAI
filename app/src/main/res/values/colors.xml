@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand colors -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_variant">#1565C0</color>
+    <color name="secondary">#00ACC1</color>
+    <color name="secondary_variant">#00838F</color>
+
+    <!-- Sensor status colors -->
+    <color name="status_active">#43A047</color>
+    <color name="status_warning">#FB8C00</color>
+    <color name="status_error">#E53935</color>
+    <color name="status_inactive">#9E9E9E</color>
+
+    <!-- Background -->
+    <color name="background_overlay">#80FFFFFF</color>
+</resources>

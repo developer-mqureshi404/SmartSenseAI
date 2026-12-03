@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904554035307",
+    "project_id": "smartsenseai-c5ecd",
+    "storage_bucket": "smartsenseai-c5ecd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904554035307:android:d2fee2481e78a9db30192e",
+        "android_client_info": {
+          "package_name": "com.example.smartsenseai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiPEb1CxtqB5Ed36N1fdiQr2uUkzuhdtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
